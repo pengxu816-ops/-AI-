@@ -1,0 +1,7 @@
+{
+  "name": "Copy of V-Master AI Video Companion",
+  "description": "A professional video intelligence and management tool powered by Gemini. Analyze links, generate metadata, and get downloading advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
